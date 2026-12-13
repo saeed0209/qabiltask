@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Velora premium car rental service">
+  <title>Velora — Premium Car Rental</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="index.html" aria-label="Velora home">
+      <span class="brand-mark">V</span>
+      <span>VELORA</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav" aria-label="Main navigation">
+      <a class="active" href="index.html">Home</a>
+      <a href="fleet.html">Fleet</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+    </nav>
+    <a class="phone-link" href="tel:+18005550114">
+      <span class="phone-icon" aria-hidden="true">↗</span>
+      <span><small>CALL US</small><strong>+1 800 555 0114</strong></span>
+    </a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> Premium car rental</p>
+        <h1>The Road Is Yours.</h1>
+        <p class="hero-copy">Find the perfect ride for every journey. Exceptional cars, effortless booking, and service that goes the extra mile.</p>
+
+        <form class="booking-bar" id="bookingForm">
+          <label>
+            <span>Pick-up location</span>
+            <div class="field"><span class="field-icon">⌖</span><input id="location" type="text" value="New York, NY" aria-label="Pick-up location" required></div>
+          </label>
+          <label>
+            <span>Pick-up date</span>
+            <div class="field"><span class="field-icon">▣</span><input id="pickupDate" type="date" aria-label="Pick-up date" required></div>
+          </label>
+          <label>
+            <span>Drop-off date</span>
+            <div class="field"><span class="field-icon">▣</span><input id="dropoffDate" type="date" aria-label="Drop-off date" required></div>
+          </label>
+          <button type="submit">Find a car <span>→</span></button>
+        </form>
+      </div>
+
+      <div class="hero-visual" aria-label="Luxury sports car">
+        <div class="visual-badge"><strong>4.9</strong><span>★★★★★</span><small>2,000+ reviews</small></div>
+      </div>
+    </section>
+
+    <section class="fleet" id="fleet">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow dark"><span></span> Our collection</p>
+          <h2>Choose Your Drive</h2>
+        </div>
+        <div class="arrows" aria-label="Vehicle carousel controls">
+          <button type="button" class="prev" aria-label="Previous vehicle">←</button>
+          <button class="next" type="button" aria-label="Next vehicle">→</button>
+        </div>
+      </div>
+
+      <div class="car-grid">
+        <article class="car-card">
+          <div class="car-image image-one"><span class="category">Luxury</span></div>
+          <div class="car-details">
+            <div><h3>Mercedes C-Class</h3><p>Automatic · 5 seats · 2 bags</p></div>
+            <div class="price"><strong>$89</strong><span>/ day</span></div>
+          </div>
+        </article>
+
+        <article class="car-card">
+          <div class="car-image image-two"><span class="category">SUV</span></div>
+          <div class="car-details">
+            <div><h3>Range Rover Sport</h3><p>Automatic · 5 seats · 4 bags</p></div>
+            <div class="price"><strong>$125</strong><span>/ day</span></div>
+          </div>
+        </article>
+
+        <article class="car-card">
+          <div class="car-image image-three"><span class="category">Sport</span></div>
+          <div class="car-details">
+            <div><h3>Porsche 911 Carrera</h3><p>Automatic · 4 seats · 2 bags</p></div>
+            <div class="price"><strong>$210</strong><span>/ day</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-image"></div>
+      <div class="about-content">
+        <p class="eyebrow dark"><span></span> Why Velora</p>
+        <h2>More Than A Rental.<br>A Better Journey.</h2>
+        <p>From a quick city escape to a cross-country adventure, we make every mile feel effortless.</p>
+        <div class="features">
+          <div><strong>24/7</strong><span>Customer support</span></div>
+          <div><strong>150+</strong><span>Premium vehicles</span></div>
+          <div><strong>12</strong><span>City locations</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <a class="brand" href="index.html"><span class="brand-mark">V</span><span>VELORA</span></a>
+    <p>© 2026 Velora Rental. Drive your story.</p>
+  </footer>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
